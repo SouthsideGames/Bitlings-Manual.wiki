@@ -9,7 +9,7 @@ Titles are equipable modifiers that change how a Bitling performs in battle and/
 - You select a Title from that tier’s choices.
 
 ## Important Rule: Only 1 Active Title Total
-Bitlings can only have **one active selected Title overall**. Equipping a new Title clears previously selected tier picks. :contentReference[oaicite:0]{index=0}
+Bitlings can only have **one active selected Title overall**. Equipping a new Title clears previously selected tier picks.
 
 ## Always-On Titles
-Some Bitlings can also have default always-on titles that apply in addition to your selected title. :contentReference[oaicite:1]{index=1}
+Some Bitlings can also have default always-on titles that apply in addition to your selected title.
