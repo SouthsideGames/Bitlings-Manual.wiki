@@ -1,17 +1,21 @@
 # Quarry
 
-Quarry is a defensive job that increases your Defense over time.
+## Allowed Type
+- **Ground**
 
-## Battle Passive — Defense Scaling
-- **+1% Defense per hour worked**
-- Maximum bonus: **+5% Defense**
+## Battle Passive(s)
+- Increases Defense.
+
+## Scaling & Caps
+- +1% Defense per hour worked  
+- Maximum: **+5% Defense**
 
 ## How It Plays
-- Smooths incoming damage across the full fight
-- Pairs well with shields and emergency healing
-- Best on frontline Bitlings that take repeated hits
+Quarry reduces incoming damage over the entire fight and pairs well with shields and Defend.
 
-## Summary
-- Role: Defense scaling
-- Scaling: Hours worked
-- Cap: +5% Defense
+## Summary Table
+| Role | Defense |
+|----|----|
+| Bonus | Defense |
+| Scaling | Hours worked |
+| Cap | +5% |
