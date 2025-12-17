@@ -1,6 +1,6 @@
 # Job + Action Synergies
 
-Jobs 1 do not exist in isolation. Their battle passives are designed to amplify **specific player actions**.
+Jobs do not exist in isolation. Their battle passives are designed to amplify **specific player actions**.
 
 Understanding these synergies is key to winning consistently, especially in Manual battles.
 
