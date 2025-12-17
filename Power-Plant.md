@@ -1,16 +1,21 @@
 # Power Plant
 
-Power Plant is a tempo job that grants a strong early Speed advantage.
+## Allowed Type
+- **Electric**
 
-## Battle Passive — Early Speed Boost
-- For the first **2 turns**, gain **+10% Speed**
+## Battle Passive(s)
+- Speed boost for early turns.
+
+## Scaling & Caps
+- First **2 turns**: **+10% Speed**
+- No scaling
 
 ## How It Plays
-- Helps you act first early
-- Strong with Focus setups and Forge openers
-- Especially valuable in Manual battles where turn order matters
+Power Plant improves initiative and enables safe Focus or burst openers.
 
-## Summary
-- Role: Tempo / Initiative
-- Duration: First 2 turns
-- Bonus: +10% Speed
+## Summary Table
+| Role | Tempo |
+|----|----|
+| Bonus | Speed |
+| Duration | First 2 turns |
+| Scaling | None |
