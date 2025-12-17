@@ -1,4 +1,4 @@
-# Shadow Market
+Shadow Market
 
 ## Allowed Type
 - **Umbral**
