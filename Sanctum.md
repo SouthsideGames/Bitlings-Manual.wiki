@@ -1,20 +1,22 @@
 # Sanctum
 
-Sanctum is an early-defense job combining a starting shield with short-term damage reduction.
+## Allowed Type
+- **Specter**
 
-## Battle Passives
-### Starting Shield
-- Start battle with a shield equal to **8% Max HP**
+## Battle Passive(s)
+- Starting shield
+- Early damage reduction
 
-### Early Damage Reduction
-- For the first **2 turns**, gain **5% damage reduction**
+## Scaling & Caps
+- Shield: **8% Max HP**
+- First 2 turns: **5% damage reduction**
+- No scaling
 
 ## How It Plays
-- Very strong early stabilization
-- Helps prevent one-shots and early spikes
-- Great with teams that need time to ramp
+Sanctum provides strong early stabilization and prevents early knockouts.
 
-## Summary
-- Role: Early defense / Stabilization
-- Shield: 8% Max HP
-- First 2 turns: 5% damage reduction
+## Summary Table
+| Role | Early Defense |
+|----|----|
+| Shield | 8% HP |
+| DR | 5% (2 turns) |
