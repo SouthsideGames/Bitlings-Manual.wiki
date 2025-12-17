@@ -1,6 +1,6 @@
 ## Core
 - [Home](Home)
-- [Getting Started](Getting Started)
+- [Getting Started]
 
 ## Battles
 - [Battle System Overview](Battle System Overview)
