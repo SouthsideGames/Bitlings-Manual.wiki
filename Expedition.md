@@ -1,26 +1,31 @@
 # Expedition
 
-Expedition is a hybrid job that improves Speed early and adds flat crit chance. This job is designed to improve consistency and tempo.
+## Allowed Type
+- **Bug**
 
-## Battle Passives
-### Early Speed Boost (Scaling)
-- For the first **2 turns**, gain Speed:
-  - Base: **+8%**
-  - +1% per hour worked
-  - Cap: **+15%**
+## Battle Passive(s)
+- Early Speed boost
+- Flat Crit Chance
 
-### Flat Crit Chance (Scaling)
-- Flat Crit Chance:
-  - Base: **+5%**
-  - +0.5% per hour worked
-  - Cap: **+10%**
+## Scaling & Caps
+**Speed**
+- Base: +8%  
+- +1% per hour  
+- Cap: **15%**
+- Duration: First 2 turns
+
+**Crit Chance**
+- Base: +5%  
+- +0.5% per hour  
+- Cap: **10%**
+- Duration: Entire battle
 
 ## How It Plays
-- Improves opening tempo while also boosting overall damage reliability
-- Great for Focus strategies and fast clears
-- Strong general-purpose job once unlocked
+Expedition improves tempo and consistency and works well with burst strategies.
 
-## Summary
-- Role: Hybrid tempo + offense
-- First 2 turns: up to +15% Speed
-- Always: up to +10% Crit Chance
+## Summary Table
+| Role | Hybrid Tempo |
+|----|----|
+| Speed | First 2 turns |
+| Crit | Always |
+| Scaling | Hours |
