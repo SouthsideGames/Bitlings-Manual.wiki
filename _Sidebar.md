@@ -1,42 +1,54 @@
-## Core
-- [Home](Home)
-- [Getting Started]
+## Bitlings: Manuel
+- [[Home]]
+- [[Getting Started]]
+
+---
 
 ## Battles
-- [Battle System Overview](Battle System Overview)
-- [Battle Actions Deep Dive](Battle Actions Deep Dive)
-- [Type Effectiveness](Type Effectiveness)
-- [Advanced Damage Mitigation](Advanced Damage Mitigation)
-- [Job Action Synergies](Job + Action Synergies)
+- [[Battle System Overview]]
+- [[Battle Actions Deep Dive]]
+- [[Advanced Damage Mitigation]]
+- [[Type Effectiveness]]
+
+---
 
 ## Jobs
-- [Job Sites Overview](Job Sites Overview)
-- [Job Type Requirements & Outputs](Job Type Requirements & Outputs)
-- [Job Production Math (Advanced)](Job Production Math (Advanced))
-- [Recommended Jobs by Playstyle](Recommended Jobs by Playstyle)
-- [Gym](Gym)
-- [Quarry](Quarry)
-- [Mine](Mine)
-- [Power Plant](Power Plant)
-- [Grove](Grove)
-- [Forge](Forge)
-- [Workshop](Workshop)
-- [Harbor](Harbor)
-- [Cryo Lab](Cryo Lab)
-- [Observatory](Observatory)
-- [Containment](Containment)
-- [Sanctum](Sanctum)
-- [Shadow Market](Shadow Market)
-- [Clinic](Clinic)
-- [Expedition](Expedition)
+- [[Job Sites Overview]]
+- [[Job Type Requirements & Outputs]]
+- [[Job Production Math (Advanced)]]
+- [[Job Action Synergies]]
+- [[Recommended Jobs by Playstyle]]
+
+### Job Pages
+- [[Gym]]
+- [[Quarry]]
+- [[Mine]]
+- [[Power Plant]]
+- [[Grove]]
+- [[Forge]]
+- [[Workshop]]
+- [[Harbor]]
+- [[Cyro Lab]]
+- [[Observatory]]
+- [[Containment]]
+- [[Wyrm Den]]
+- [[Shadow Market]]
+- [[Sanctum]]
+- [[Clinic]]
+- [[Expedition]]
+
+---
 
 ## Titles
-- [Titles Overview](Titles Overview)
-- [How to Unlock & Equip Titles](How to Unlock & Equip Titles)
-- [Title Categories](Title Categories)
-- [Battle Timing & Stacking Rules](Battle Timing & Stacking Rules)
-- [Titles in the Damage Pipeline](Titles in the Damage Pipeline)
-- [Victory Rewards from Titles](Victory Rewards from Titles)
+- [[Titles Overview]]
+- [[How to Unlock & Equip Titles]]
+- [[Title Categories]]
+- [[Battle Timing & Stacking Rules]]
+- [[Titles in the Damage Pipeline]]
+- [[Victory Rewards from Titles]]
+
+---
 
 ## Reference
-- [Glossary & Reference Tables](Glossary & Reference Tables)
+- [[Advanced Strategy & Optimization]]
+- [[Glossary & Reference Tables]]
