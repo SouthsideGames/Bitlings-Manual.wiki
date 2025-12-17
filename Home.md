@@ -11,4 +11,4 @@ This guide covers:
 
 Use the sidebar to navigate the manual.
 
-_Last updated: Latest_
+_Last updated: December 2025_
