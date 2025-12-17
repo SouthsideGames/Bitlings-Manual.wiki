@@ -1,17 +1,21 @@
 # Mine
 
-Mine is a scaling offense job that increases Attack over time.
+## Allowed Type
+- **Rock**
 
-## Battle Passive — Attack Scaling
-- **+2% Attack per hour worked**
-- Maximum bonus: **+10% Attack**
+## Battle Passive(s)
+- Attack scaling.
+
+## Scaling & Caps
+- +2% Attack per hour worked  
+- Maximum: **+10%**
 
 ## How It Plays
-- Strong all-around damage scaling
-- Better in longer fights than Forge (which is first-hit only)
-- Great for Idle battles and consistent farming
+Mine is reliable, long-term damage scaling for farming and Idle battles.
 
-## Summary
-- Role: Damage scaling
-- Scaling: Hours worked
-- Cap: +10% Attack
+## Summary Table
+| Role | Damage Scaling |
+|----|----|
+| Bonus | Attack |
+| Scaling | Hours |
+| Cap | +10% |
