@@ -1,18 +1,23 @@
 # Grove
 
-Grove is a sustain job that provides consistent end-of-turn healing.
+## Allowed Type
+- **Grass**
 
-## Battle Passive — Regeneration
-- Regeneration lasts effectively the **entire battle**
-- Base healing: **2% Max HP per turn**
-- Additional scaling: **+0.5% per hour worked**
-- Maximum healing: **6% Max HP per turn**
+## Battle Passive(s)
+- End-of-turn regeneration.
+
+## Scaling & Caps
+- Base: 2% Max HP per turn  
+- +0.5% per hour worked  
+- Maximum: **6% per turn**
+- Duration: Entire battle
 
 ## How It Plays
-- Excellent for long fights and Idle battles
-- Strong synergy with higher Max HP (Gym) and shields (Harbor/Sanctum)
+Grove excels in long fights and Idle battles, providing steady sustain.
 
-## Summary
-- Role: Sustain / Regen
-- Scaling: Hours worked
-- Cap: 6% Max HP per turn
+## Summary Table
+| Role | Sustain |
+|----|----|
+| Bonus | Regen |
+| Duration | Full battle |
+| Cap | 6%/turn |
