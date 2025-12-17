@@ -1,18 +1,22 @@
 # Cryo Lab
 
-Cryo Lab is a defensive job that reduces the chance of receiving critical hits.
+## Allowed Type
+- **Ice**
 
-## Battle Passive — Crit Resistance Scaling
-- Base Crit Resist: **+5%**
-- Additional scaling: **+1% per hour worked**
-- Maximum Crit Resist: **+10%**
+## Battle Passive(s)
+- Crit resistance.
+
+## Scaling & Caps
+- Base: +5% Crit Resist  
+- +1% per hour worked  
+- Maximum: **+10%**
 
 ## How It Plays
-- Reduces burst damage variance
-- Strong against enemies that rely on crit spikes
-- Pairs well with shields and damage reduction
+Cryo Lab reduces burst variance and is excellent against crit-heavy enemies.
 
-## Summary
-- Role: Anti-burst / Consistency
-- Scaling: Hours worked
-- Cap: +10% Crit Resist
+## Summary Table
+| Role | Anti-Burst |
+|----|----|
+| Bonus | Crit Resist |
+| Scaling | Hours |
+| Cap | +10% |
