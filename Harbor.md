@@ -1,14 +1,24 @@
 # Harbor
 
-The Harbor provides early protection.
+## Allowed Type
+- **Water**
 
-- Start battle with a shield
-- Small regeneration for first turns
-- No scaling required
+## Battle Passive(s)
+- Starting shield
+- Short-term regeneration
 
-## Passive Values (Exact)
+## Scaling & Caps
 - Start shield: **5% Max HP**
-- Regen duration: **2 turns**
-- Regen amount: **1% Max HP per turn**
+- Regen: **1% Max HP per turn**
+- Duration: 2 turns
+- No scaling
 
-Strong early defense job.
+## How It Plays
+Harbor smooths early damage spikes and stabilizes fragile Bitlings.
+
+## Summary Table
+| Role | Early Defense |
+|----|----|
+| Shield | 5% HP |
+| Regen | 1% × 2 turns |
+| Scaling | None |
