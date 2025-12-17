@@ -1,9 +1,23 @@
 # Wyrm Den
 
-The Wyrm Den rewards fighting while injured.
+## Allowed Type
+- **Wyrm**
 
-- Attack surge at low HP
-- Triggers once per battle
-- High risk, high reward
+## Battle Passive(s)
+- Low-HP attack surge.
 
-Excellent for comeback strategies.
+## Scaling & Caps
+- Triggers at low HP
+- **+15% Attack**
+- Once per battle
+- No scaling
+
+## How It Plays
+Wyrm Den enables clutch comebacks but requires surviving damage.
+
+## Summary Table
+| Role | Clutch Damage |
+|----|----|
+| Bonus | +15% ATK |
+| Trigger | Low HP |
+| Scaling | None |
