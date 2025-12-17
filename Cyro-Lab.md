@@ -1,7 +1,7 @@
 # Cryo Lab
 
 ## Allowed Type
-- **Ice**
+- **Ice 1**
 
 ## Battle Passive(s)
 - Crit resistance.
