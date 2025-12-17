@@ -1,20 +1,23 @@
 # Observatory
 
-Observatory is a hybrid job that boosts your crit chance permanently and adds early crit resistance.
+## Allowed Type
+- **Oracle**
 
-## Battle Passives
-### Flat Crit Chance
-- **+10% Crit Chance** (always active)
+## Battle Passive(s)
+- Flat crit chance
+- Early crit resistance
 
-### Early Crit Resistance
-- For the first **2 turns**, gain **+10% Crit Resist**
+## Scaling & Caps
+- Always: **+10% Crit Chance**
+- First 2 turns: **+10% Crit Resist**
+- No scaling
 
 ## How It Plays
-- Reliable across both short and long fights
-- Great general-purpose job for consistent performance
-- Strong vs crit-heavy opponents
+Observatory is a reliable hybrid job that improves consistency in all fights.
 
-## Summary
-- Role: Hybrid (Offense + Defense)
-- Always: +10% Crit Chance
-- First 2 turns: +10% Crit Resist
+## Summary Table
+| Role | Hybrid |
+|----|----|
+| Crit | +10% |
+| Crit Resist | First 2 turns |
+| Scaling | None |
