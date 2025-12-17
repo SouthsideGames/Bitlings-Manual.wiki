@@ -1,18 +1,22 @@
 # Containment
 
-Containment is a mitigation job that reduces incoming damage for the entire battle.
+## Allowed Type
+- **Corrupt**
 
-## Battle Passive — Damage Reduction Scaling
-- Base Damage Reduction: **5%**
-- Additional scaling: **+1% per hour worked**
-- Maximum Damage Reduction: **10%**
+## Battle Passive(s)
+- Flat damage reduction.
+
+## Scaling & Caps
+- Base: 5% reduction  
+- +1% per hour worked  
+- Maximum: **10%**
 
 ## How It Plays
-- One of the strongest defensive effects because it applies before shields and HP loss
-- Excellent for Idle battle reliability
-- Combines extremely well with Defend and Clinic
+Containment is one of the strongest defensive jobs because it applies before shields and HP loss.
 
-## Summary
-- Role: Mitigation (best-in-class)
-- Scaling: Hours worked
-- Cap: 10% damage reduction
+## Summary Table
+| Role | Mitigation |
+|----|----|
+| Bonus | Damage Reduction |
+| Scaling | Hours |
+| Cap | 10% |
