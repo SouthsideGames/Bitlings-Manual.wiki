@@ -9,6 +9,8 @@
 - [[Battle Actions Deep Dive]]
 - [[Advanced Damage Mitigation]]
 - [[Type Effectiveness]]
+- [[Battle Boosters]]
+- [[Auto & Idle Battles]]
 
 ---
 
