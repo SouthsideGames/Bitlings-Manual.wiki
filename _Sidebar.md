@@ -51,6 +51,19 @@
 
 ---
 
+## Game Systems
+- [[Energy & Encounters]]
+- [[World Events]]
+- [[Seeds]]
+- [[Progression & Rewards]]
+
+---
+
+## Shop
+- [[Shop Overview]]
+
+---
+
 ## Reference
 - [[Advanced Strategy & Optimization]]
 - [[Glossary & Reference Tables]]
