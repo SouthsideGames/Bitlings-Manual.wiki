@@ -16,11 +16,11 @@ Encounters are the primary way to begin battles.
 
 Typical encounter interactions include:
 
-Starting an encounter
+- Starting an encounter
 
-Confirming battle actions
+- Confirming battle actions
 
-Navigating between menu options
+- Navigating between menu options
 
 Encounters are the main entry point for battles and rewards.
 
