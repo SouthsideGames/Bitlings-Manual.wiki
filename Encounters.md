@@ -2,8 +2,6 @@ Encounters are the primary way players engage in battles and discover new Bitlin
 
 During an encounter, players fight a wild Bitling and can earn rewards if they win.
 
-***
-
 ## Overview
 
 Encounters trigger battles between your team and an enemy Bitling.
@@ -17,8 +15,6 @@ Winning encounters allows players to:
 - Progress through the game
 
 Encounters are the core activity used to grow your roster and advance through the game.
-
-***
 
 ## How Encounters Work
 
@@ -34,8 +30,6 @@ During the battle:
 
 Winning the battle grants rewards and may allow the Bitling to join your roster.
 
-***
-
 ## Key Mechanics
 
 - Encounters start battles with wild Bitlings
@@ -48,8 +42,6 @@ Winning the battle grants rewards and may allow the Bitling to join your roster.
 
 Encounters are the primary way to recruit new Bitlings.
 
-***
-
 ## Strategy
 
 To succeed in encounters:
@@ -61,8 +53,6 @@ To succeed in encounters:
 - Adjust your team if certain encounters become difficult
 
 A strong and adaptable team will perform better across different encounters.
-
-***
 
 ## Related Pages
 
