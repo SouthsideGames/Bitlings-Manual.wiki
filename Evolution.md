@@ -1,4 +1,3 @@
-## Evolution
 Some Bitlings can evolve into stronger forms.
 
 Evolution improves a Bitling’s overall power and may change its appearance or abilities.
