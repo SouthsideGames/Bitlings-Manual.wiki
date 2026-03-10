@@ -20,7 +20,7 @@ Earn rewards for victory
 Progress toward unlocking new systems
 Encounters become more challenging as your team grows stronger.
 
-### Battles
+## Battles
 Battles are turn-based encounters between your Bitlings and enemies.
 Combat focuses on:
 Turn order based on speed
