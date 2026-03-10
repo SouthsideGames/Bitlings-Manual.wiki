@@ -1,6 +1,22 @@
 ## Bitlings: Manuel
 - [[Home]]
 - [[Getting Started]]
+- [[Game Overview]]
+- [[Core Gameplay Loop]]
+- [[Controls]]
+
+---
+
+## Bitlings
+- [[What Are Bitlings]]
+- [[Bitling Types]]
+- [[Evolution]]
+
+---
+
+## Encounters
+- [[Encounters]]
+- [[Auto Encounters]]
 
 ---
 
@@ -8,8 +24,10 @@
 - [[Battle System Overview]]
 - [[Battle Actions Deep Dive]]
 - [[Advanced Damage Mitigation]]
+- [[Critical Hits]]
 - [[Type Effectiveness]]
 - [[Battles Boosters]]
+- [[Status Effects]]
 - [[Auto & Idle Battles]]
 
 ---
@@ -22,6 +40,7 @@
 - [[Recommended Jobs by Playstyle]]
 
 ### Job Pages
+- [[Jobs]]
 - [[Gym]]
 - [[Quarry]]
 - [[Mine]]
@@ -56,11 +75,31 @@
 - [[World Events]]
 - [[Seeds]]
 - [[Progression & Rewards]]
+- [[Achievements]]
 
 ---
 
 ## Shop
 - [[Shop Overview]]
+
+---
+
+## Progression
+- [[Player Rank]]
+- [[Promotions]]
+
+---
+
+## Modes
+- [[Iron Career Mode]]
+- [[Seeds]]
+
+---
+
+## Strategy
+- [[Beginner Guide]]
+- [[Team Building]]
+- [[Job Optimization]]
 
 ---
 
