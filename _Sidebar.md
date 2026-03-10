@@ -102,5 +102,4 @@
 ---
 
 ## Reference
-- [[Advanced Strategy & Optimization]]
 - [[Glossary & Reference Tables]]
