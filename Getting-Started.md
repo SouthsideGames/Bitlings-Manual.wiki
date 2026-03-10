@@ -1,25 +1,51 @@
 # Getting Started
 
-This section explains the fundamentals needed to begin playing Bitlings effectively.
+This section explains the fundamentals needed to begin playing Bitlings.
+Bitlings is a creature management and strategy game where players build a roster of Bitlings, battle encounters, and grow stronger through progression systems.
 
 ## Core Game Loop
-Recruit Bitlings, assign them to vital jobs, and keep production running through smart management and battles.
+Most gameplay follows a simple cycle:
+Trigger an encounter
+Battle a wild Bitling
+Earn rewards from victory
+Strengthen your team
+Repeat with tougher encounters
+Progression comes from improving your roster and unlocking new systems over time.
 
-A typical session:
-1. Spend Energy to start an encounter
-2. Battle a wild Bitling
-3. Win to recruit and earn resources
-4. Assign Bitlings to job sites
-5. Use resources to grow and unlock systems
+## Encounters
+Encounters are the primary way to engage in battles.
+During an encounter you will:
+Fight enemy Bitlings
+Earn rewards for victory
+Progress toward unlocking new systems
+Encounters become more challenging as your team grows stronger.
 
-## Battle Modes
-### Manual Battle
-Players choose one action per turn.
+### Battles
+Battles are turn-based encounters between your Bitlings and enemies.
+Combat focuses on:
+Turn order based on speed
+Type advantages
+Strategic team composition
+Understanding battle mechanics is important for progressing through harder encounters.
+See the Battle System page for full details.
 
-### Idle Battle
-Battles resolve automatically if unlocked.
+## Bitlings
+Bitlings are the creatures that make up your team.
+Each Bitling has:
+A type
+Base stats
+Growth potential
+Possible evolutions
+Different Bitlings excel in different roles.
+Building a balanced roster is key to long-term success.
 
-## Early Priorities
-- Capture Bitlings
-- Unlock job sites
-- Stabilize survival before chasing damage
+## Systems You Will Unlock
+As you progress, additional gameplay systems become available.
+
+Examples include:
+Jobs
+Titles
+Evolution
+Advanced battle mechanics
+
+These systems expand how you strengthen and customize your Bitlings.
