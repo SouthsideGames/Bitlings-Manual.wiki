@@ -30,11 +30,11 @@ During battles, players select actions for their Bitlings each turn.
 
 Common actions include:
 
-Selecting an attack
+- Selecting an attack
 
-Confirming the chosen action
+- Confirming the chosen action
 
-Progressing to the next turn
+- Progressing to the next turn
 
 Understanding how to navigate battle actions is essential for winning encounters.
 
@@ -44,18 +44,18 @@ Players will also interact with several menus to manage their roster and systems
 
 Menus allow players to:
 
-View their Bitlings
+- View their Bitlings
 
-Manage progression systems
+- Manage progression systems
 
-Navigate between gameplay screens
+- Navigate between gameplay screens
 
 These menus provide access to the game's major systems.
 
 ## Related Pages
 
-Getting Started
+- Getting Started
 
-Encounters
+- Encounters
 
-Battle System
+- Battle System
