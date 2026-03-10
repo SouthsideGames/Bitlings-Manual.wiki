@@ -14,11 +14,11 @@ When Auto Encounters are active:
 
 1. The game automatically begins an encounter
 
-- The battle resolves using automatic battle behavior
+2. The battle resolves using automatic battle behavior
 
-- Rewards are granted if the encounter is won
+3. Rewards are granted if the encounter is won
 
-- A new encounter begins automatically
+4. A new encounter begins automatically
 
 This cycle continues until the player stops Auto Encounters.
 
