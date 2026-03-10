@@ -1,8 +1,6 @@
 ## Bitlings: Manuel
 - [[Home]]
 - [[Getting Started]]
-- [[Game Overview]]
-- [[Core Gameplay Loop]]
 - [[Controls]]
 
 ---
