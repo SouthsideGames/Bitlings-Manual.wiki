@@ -1,4 +1,4 @@
-Welcome to the Bitlings Player Manual.
+## Welcome to the Bitlings Player Manual.
 
 This manual explains the systems, mechanics, and strategies needed to play Bitlings effectively. It is designed to help both new and experienced players understand how the game works and how to build stronger teams.
 
