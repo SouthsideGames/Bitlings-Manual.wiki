@@ -1,14 +1,28 @@
-# Type Effectiveness
+Type Effectiveness determines how much damage Bitlings deal and receive during battle.
 
-Type effectiveness modifies damage dealt.
+Understanding type interactions allows players to build stronger teams and gain an advantage in encounters.
 
-## Multipliers
-- 2.0× — Super Effective
-- 1.5× / 1.25× — Advantage
-- 1.0× — Neutral
-- 0.75× / 0.5× — Resisted
+## Overview
 
-Same-type matchups are always neutral.
+Each Bitling has a type, and each type interacts differently with others.
+
+When attacking:
+
+- Some types deal increased damage
+- Some types deal reduced damage
+- Some matchups are neutral
+
+Using the correct type against an opponent can significantly improve battle performance.
+
+## How Type Effectiveness Works
+
+When a Bitling attacks:
+
+- If it has an advantage → increased damage
+- If it has a disadvantage → reduced damage
+- If neither → normal damage
+
+These interactions apply every time damage is calculated during battle.
 
 ---
 
@@ -236,12 +250,42 @@ Same-type matchups are always neutral.
 
 ---
 
-## Notes & Design Rules
+## Notes on Advanced Types
 
-- Same-type matchups are always **neutral (1.0×)**
-- Some matchups use **partial advantages** (1.25×, 1.5×, 0.75×) for finer balance
-- Titles, temporary items, and resist effects may modify incoming or outgoing effectiveness
+Some types do not follow traditional strength/weakness rules.
 
----
+These types provide unique effects instead:
 
-> **Strategy Tip:** Because Bitlings uses partial effectiveness values, defensive planning and resist effects can be just as important as offensive typing.
+- Oracle – Gains bonuses based on turn order
+- Wyrm – Focuses on multi-target attacks
+- Umbral – Sustains through healing
+- Alloy – Resistant to status effects
+- Specter – Avoids damage through evasion
+
+These types rely more on mechanics than direct counters.
+
+## Key Mechanics
+
+- Types affect damage dealt and received
+- Strong matchups increase effectiveness
+- Weak matchups reduce effectiveness
+- Some types provide unique mechanics instead of direct counters
+
+Understanding types improves both offense and defense.
+
+## Strategy
+
+To use types effectively:
+
+- Build teams with multiple types
+- Avoid stacking the same type
+- Adjust your team based on encounter difficulty
+- Use strong matchups to defeat enemies faster
+
+A well-balanced team will perform better across all encounters.
+
+## Related Pages
+
+- Battle System
+- Bitlings Overview
+- Status Effects
