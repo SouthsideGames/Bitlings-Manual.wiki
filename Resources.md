@@ -21,16 +21,9 @@ Managing resources efficiently is important for long-term success.
 
 The following resources exist in Bitlings:
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Core Resource | Description
 -- | --
 Credits | Primary currency used for trading and progression.
 Energy | Used to initiate encounters and gameplay actions.
 Material | Used for crafting and job-related systems.
 Medkit | Used for recovery or support-related mechanics.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
