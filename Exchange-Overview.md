@@ -5,9 +5,9 @@ It introduces an economy system where value changes over time, encouraging strat
 
 The Exchange is a system where players can:
 
--Trade Bitlings or resources
--Earn rewards such as Credits or materials
--Take advantage of changing market values
+- Trade Bitlings or resources
+- Earn rewards such as Credits or materials
+- Take advantage of changing market values
 
 The value of trades is influenced by demand and trends, making timing an important factor.
 
