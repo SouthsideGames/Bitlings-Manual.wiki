@@ -35,6 +35,7 @@ Trends indicate how an item's value is changing over time.
 Trends help predict whether a value may improve or decline.
 
 ## How Values Change
+
 Market values update over time based on:
 
 - Demand level
@@ -44,6 +45,7 @@ Market values update over time based on:
 This creates a dynamic system where values are constantly shifting.
 
 ## Key Mechanics
+
 - Each item has a dynamic value
 - Demand affects how valuable trades are
 - Trends indicate future movement
@@ -52,6 +54,7 @@ This creates a dynamic system where values are constantly shifting.
 Players can use this information to decide when to trade.
 
 ## Strategy
+
 To maximize value:
 
 - Trade during High or Surge demand
