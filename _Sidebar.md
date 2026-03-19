@@ -91,7 +91,7 @@
 
 ## Exchange
 - [[Exchange Overview]]
-- [[Exchange Upgrades]]
+- [[Market & Value System]]
 
 ---
 
