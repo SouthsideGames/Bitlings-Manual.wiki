@@ -88,6 +88,12 @@
 
 ---
 
+## Exchange
+- [[Exchange Overview]]
+- [[Exchange Upgrades]]
+
+---
+
 ## Modes
 - [[Iron Career Mode]]
 - [[Seeds]]
