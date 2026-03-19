@@ -54,3 +54,52 @@ Market Tokens| Description
 -- | --
 Bull Token | Represents a rising market condition or bonus.
 Bear Token | Represents a declining market condition or trade modifier.
+
+## How Resources Are Earned
+
+Players can earn resources through:
+
+- Winning encounters
+- Completing jobs
+- Using the Exchange
+- Completing requests
+
+Different systems provide different types of resources.
+
+## How Resources Are Used
+
+Resources are used across multiple systems:
+
+- Encounters – Energy is used to initiate battles
+- Jobs – Generate materials and system resources
+- Exchange – Trade resources for rewards
+- Progression – Unlock and improve systems
+
+Understanding how resources connect across systems is key to efficient progression.
+
+## Key Mechanics
+
+- Resources are earned from multiple systems
+- Different resources serve different purposes
+- Some resources are more rare than others
+- Efficient management improves progression speed
+
+Players should prioritize resources based on their current goals.
+
+## Strategy
+
+To manage resources effectively:
+
+- Maintain a steady supply of Energy for encounters
+- Use Jobs to generate consistent resources
+- Trade resources strategically in the Exchange
+- Save rare resources for important upgrades
+
+Balancing resource generation and spending will lead to faster progression.
+
+## Related Pages
+
+- Jobs
+- Exchange Overview
+- Market & Value System
+- Requests
