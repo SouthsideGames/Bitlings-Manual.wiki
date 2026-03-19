@@ -68,6 +68,11 @@
 
 ---
 
+## Resources
+- [[Resources]]
+
+---
+
 ## Game Systems
 - [[Energy & Encounters]]
 - [[World Events]]
