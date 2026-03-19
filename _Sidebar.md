@@ -101,7 +101,6 @@
 ---
 
 ## Strategy
-- [[Beginner Guide]]
 - [[Team Building]]
 - [[Job Optimization]]
 
