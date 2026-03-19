@@ -22,8 +22,46 @@ Demand represents how valuable an item currently is.
 
 Higher demand results in better trade outcomes.
 
+## Market Trends
+
+Trends indicate how an item's value is changing over time.
+
 | Trend   | Description                         |
 | ------- | ----------------------------------- |
 | Falling | Value is decreasing                 |
 | Stable  | Value is not changing significantly |
 | Rising  | Value is increasing                 |
+
+Trends help predict whether a value may improve or decline.
+
+## How Values Change
+Market values update over time based on:
+
+- Demand level
+- Trend direction
+- Internal market fluctuations
+
+This creates a dynamic system where values are constantly shifting.
+
+## Key Mechanics
+- Each item has a dynamic value
+- Demand affects how valuable trades are
+- Trends indicate future movement
+- Values change over time
+
+Players can use this information to decide when to trade.
+
+## Strategy
+To maximize value:
+
+- Trade during High or Surge demand
+- Watch for Rising trends before trading
+- Avoid trading during falling markets
+- Plan trades instead of trading immediately
+
+Patience and timing will lead to better rewards.
+
+## Related Pages
+- Exchange Overview
+- Requests
+- Resources
