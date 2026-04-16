@@ -101,7 +101,8 @@
 ---
 
 ## Modes
-- [[Iron Career Mode]]
+- [[Executive Trial Mode]]
+- [[BRN Arena]]
 - [[Seeds]]
 
 ---
