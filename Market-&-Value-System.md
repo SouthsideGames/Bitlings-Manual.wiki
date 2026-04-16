@@ -62,6 +62,16 @@ Market values update over time based on:
 
 This creates a dynamic system where values are constantly shifting.
 
+## Trends
+
+Trends indicate how a Bitling’s value is changing:
+
+- Rising – Value is increasing  
+- Falling – Value is decreasing  
+- Stable – No major change  
+
+Watching trends can help players decide when to trade.
+
 ## Key Mechanics
 
 - Each item has a dynamic value
