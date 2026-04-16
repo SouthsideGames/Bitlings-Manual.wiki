@@ -1,18 +1,18 @@
-Iron Career Mode is a high-risk challenge mode designed for experienced players.
+Executive Trial Mode is a high-risk challenge mode designed for experienced players.
 
 In this mode, battles carry permanent consequences, and every decision matters. Players must carefully manage their team and strategy to survive.
 
 ## Overview
 
-Iron Career Mode introduces a more difficult version of the game where mistakes are costly.
+Executive Trial Mode introduces a more difficult version of the game where mistakes are costly.
 
 Unlike normal gameplay, Bitlings that are defeated during battle may be permanently lost. This forces players to plan carefully and value every member of their team.
 
-Iron Career Mode is intended for players who want a deeper strategic challenge.
+Executive Trial Mode is intended for players who want a deeper strategic challenge.
 
-## How Iron Career Mode Works
+## How Executive Trial Mode Works
 
-When Iron Career Mode is active:
+When Executive Trial Mode is active:
 
 1. Players begin a special career run
 
@@ -38,7 +38,7 @@ Iron Career Mode rewards careful planning and smart decision making.
 
 ## Strategy
 
-Players attempting Iron Career Mode should focus on:
+Players attempting Executive Trial Mode should focus on:
 
 - Building balanced teams with multiple types
 
@@ -50,9 +50,9 @@ Players attempting Iron Career Mode should focus on:
 
 A cautious and adaptable strategy will greatly improve survival.
 
-## Who Should Play Iron Career Mode
+## Who Should Play Executive Trial Mode
 
-Iron Career Mode is best suited for players who:
+Executive Trial Mode is best suited for players who:
 
 - Understand the core battle system
 
