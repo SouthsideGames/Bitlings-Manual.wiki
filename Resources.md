@@ -98,6 +98,8 @@ To manage resources effectively:
 
 Balancing resource generation and spending will lead to faster progression.
 
+Some resources have limits (such as Arena Tickets)
+
 ## Related Pages
 
 - Jobs
