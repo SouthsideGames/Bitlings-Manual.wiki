@@ -6,6 +6,26 @@ Each week, a new World Event may activate, changing how certain systems behave.
 
 ---
 
+## How World Events Work
+
+World Events apply temporary changes across the game.
+
+They can affect:
+
+- Battles  
+- Exchange values  
+- Resource generation  
+- System availability  
+
+Each event includes:
+
+- A ticker message (short summary)  
+- A full description (detailed explanation)  
+
+Events may be scheduled or triggered as part of game systems.
+
+---
+
 ## What World Events Can Affect
 
 World Events may modify:
