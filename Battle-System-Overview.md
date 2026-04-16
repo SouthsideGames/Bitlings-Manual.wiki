@@ -22,6 +22,17 @@ A typical battle follows this flow:
 
 Understanding this flow is key to improving performance in combat.
 
+## Battle Flow
+
+Battles follow a consistent sequence:
+
+1. Start of turn effects (status triggers)  
+2. Action phase (attacks and abilities)  
+3. Damage and effect resolution  
+4. End of turn updates  
+
+This order remains consistent across all battles.
+
 ## Turn Order
 
 Turn order determines which Bitling acts first.
