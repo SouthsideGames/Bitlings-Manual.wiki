@@ -71,6 +71,18 @@ Status effects are useful for:
 
 A team that uses status effects well can create strong advantages even without relying only on raw damage.
 
+## Status Rules
+
+Each Bitling can only have one active status at a time.
+
+- Status effects do not stack  
+- Applying a new status replaces the current one  
+- Most statuses trigger at the start of a turn  
+- Timed statuses decrease in duration after they activate  
+- Some statuses are persistent and last the entire battle  
+
+Understanding status timing is important for predicting battle outcomes.
+
 ## Related Pages
 
 - Battle System
