@@ -9,6 +9,24 @@ These conditions can increase or decrease the rewards received from trades.
 
 Players who understand the market can earn significantly more rewards.
 
+## Market Behavior
+
+Bitling values are not static.
+
+Each Bitling has:
+
+- A current value  
+- A previous value  
+- A trend (rising, falling, or stable)  
+
+Values can change based on:
+
+- Demand  
+- Market activity  
+- World Events  
+
+This creates a dynamic market where timing matters.
+
 ## Demand Levels
 
 Demand represents how valuable an item currently is.
