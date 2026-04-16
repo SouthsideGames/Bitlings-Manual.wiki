@@ -49,6 +49,7 @@ Shiny Orb | Rare resource used for special upgrades or interactions.
 Blessing Scale | Used for advanced progression systems.
 Coffee | Boost-related resource that improves performance temporarily.
 Growth Core | Used to enhance Bitling growth and progression.
+Arena Resource | Used to enter Arena tournaments. 1 ticket is required per entry.
 
 Market Tokens| Description
 -- | --
