@@ -96,6 +96,7 @@
 ## Progression
 - [[Player Rank]]
 - [[Promotions]]
+- [[Promotion XP and Rank]]
 
 ---
 
@@ -103,6 +104,7 @@
 - [[Exchange Overview]]
 - [[Market & Value System]]
 - [[Requests]]
+- [[Exchange Upgrades]]
 
 ---
 
