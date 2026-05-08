@@ -78,6 +78,7 @@
 ## Game Systems
 - [[Energy & Encounters]]
 - [[World Events]]
+- [[World Event Effects]]
 - [[Seeds]]
 - [[Progression & Rewards]]
 - [[Achievements]]
