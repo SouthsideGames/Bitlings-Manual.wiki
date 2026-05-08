@@ -79,6 +79,7 @@
 - [[Seeds]]
 - [[Progression & Rewards]]
 - [[Achievements]]
+- [[Synergies]]
 
 ---
 
