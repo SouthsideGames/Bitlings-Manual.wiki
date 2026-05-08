@@ -28,6 +28,7 @@
 - [[Status Effects]]
 - [[Auto & Idle Battles]]
 
+
 ---
 
 ## Jobs
@@ -70,6 +71,7 @@
 
 ## Resources
 - [[Resources]]
+- [[Resource Caps]]
 
 ---
 
@@ -80,6 +82,9 @@
 - [[Progression & Rewards]]
 - [[Achievements]]
 - [[Synergies]]
+- [[Retirement and the Mentor Hall]]
+- [[Honor System]]
+
 
 ---
 
@@ -111,6 +116,9 @@
 ## Strategy
 - [[Team Building]]
 - [[Job Optimization]]
+- [[Stat Scaling]]
+- [[Damage Formula]]
+- [[Health Regeneration]]
 
 ---
 
